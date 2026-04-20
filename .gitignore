@@ -28,3 +28,13 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+*.class
+*.log
+*.jar
+target/
+.idea/
+*.iml
+.settings/
+.project
+.classpath
